@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-11-29T13:49-04:00",
+ "gerado_em": "2026-11-29T20:12-04:00",
  "hoje": "2026-11-29",
  "dias": [
   "2026-11-30",
@@ -10,23 +10,6 @@
   "2026-12-04"
  ],
  "eventos": [
-  {
-   "id": "3d693287b11a",
-   "data": "2026-11-29",
-   "nivel": "verde",
-   "titulo": "Hospital Metropolitano realiza mutirão de cirurgia de retirada de vesícula pelo SUS em Mato Grosso",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Só Notícias",
-    "url": "https://www.sonoticias.com.br/saude/hospital-metropolitano-realiza-mutirao-de-cirurgia-de-retirada-de-vesicula-pelo-sus-em-mato-grosso/",
-    "oficial": false
-   },
-   "publicado_em": "2026-11-29",
-   "pode_mudar": true,
-   "orgaos": [
-    "ses"
-   ]
-  },
   {
    "id": "8e901c372bdf",
    "data": "2026-12-07",
