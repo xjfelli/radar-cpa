@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-11-30T04:20-04:00",
+ "gerado_em": "2026-11-30T18:31-04:00",
  "hoje": "2026-11-30",
  "dias": [
   "2026-11-30",
@@ -10,6 +10,40 @@
   "2026-12-04"
  ],
  "eventos": [
+  {
+   "id": "371242935827",
+   "data": "2026-11-30",
+   "nivel": "verde",
+   "titulo": "Detran-RN realiza mutirão de exames de CNH e leva atendimento a 28 municípios em dezembro",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Portal Diário do RN",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1pjek1nRm1nc3pXV2V3WngwNlZmZmxYd3VEVDJVZ0I2cEEwUlRfalJMZWhkclUtNE1GTVN2dEZjazZVOE5TN1R0cW1nR3pvY1lXdUdwdkwxSk14cDF4MmlTUnNSUjJGSG40SHdZT0hrYTlHZTd1TUkzNVVza0t5Q3k4b0RWWWluY0plTXd5eDF5a0hDY3ZVYTFIZVlqV3lFcFI5UkhseGtxeGY3b1BPeFdXQzBFNlk?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-11-30",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
+  {
+   "id": "f73399fbfabe",
+   "data": "2026-11-30",
+   "nivel": "ambar",
+   "titulo": "Professores da Seduc em Manaus deflagram greve por suspensão do plano de saúde",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "amazonas atual",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUG1oUGkyQ2NSV0c0alI3OVZqQWxRMGVqMkwtQ3VmNWVNbGJ2M0tGdVozSG9la0VEMDl4NC1KWUlJeHpRd0JiVk1PNWR5N19CZk5RU1MxOEsxYTRaVk8tZUJjQWFXVHdZdzBxLUI0VEs5Rm1DQmdWOTktb1dLbG9LZFlKNDhpT3l1Z2pycjc3dHlaSFB0UFBjbG1vR2VtZWZrUk9PMjRwNlpib0N2?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-11-30",
+   "pode_mudar": true,
+   "orgaos": [
+    "seduc"
+   ]
+  },
   {
    "id": "8e901c372bdf",
    "data": "2026-12-07",
