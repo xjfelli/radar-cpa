@@ -1,27 +1,27 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-01T12:02-04:00",
- "hoje": "2026-12-01",
+ "gerado_em": "2026-12-02T11:06-04:00",
+ "hoje": "2026-12-02",
  "dias": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "eventos": [
   {
-   "id": "ecc9496375f3",
-   "data": "2026-12-01",
-   "nivel": "verde",
-   "titulo": "Detran-RN realiza mutirão de exames de CNH e leva atendimento a 28 municípios em dezembro -",
+   "id": "7d48672c5cb1",
+   "data": "2026-12-02",
+   "nivel": "ambar",
+   "titulo": "Detran|ES divulga recesso de provas práticas e interrupção das transferências de veículos de outros estados",
    "detalhe": "Notícia na imprensa — confira a fonte",
    "fonte": {
-    "nome": "- Mossoró Online",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDVCbWtkQkhqSUItRFpPYjM5bHlLOGZXaHFhY0R1QTQ4bkFIeXA3bVdyNURnMWswVlJ6aHlTczZUYUVnUUhrNFhoVW12c2FGVEpZMGhPQTNrUDE1Y2Vodkk5Y1lwdVhENXhTUnVjbDQ4b1hINEs0d2MzNGh6LU5JajRUVVZLdG9Qb2MzMU03QVE1cWVicXJZdk1WYXdycTVqNVV0WlpVcm9RQ3F0OFlMM1FWTlV0bjRCZ2Jj?oc=5",
+    "nome": "SiteBarra",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHBFNXVOYzFiMEZGSEVyaXIxQ1BFcllxR3FRQVpyWmNfSXNBM1lydDlOV3Y3eG5RdDJuRlk2RGhIVmVRRUxpV2JKbnJRREJuRVRUWThvaUhWZDlPaUxtNkpxZDA1Z2JUSUIwcGtyZG5sWHdLNEU5NXBZY1NZV1Etb25MUVFQVko4MEVmakRzbldfUWhOdFVxelAwZmthejhPeGkzRGF6cGdFWWVNUmZEMm0zbzV0NE81ZlJsTC04S2lsRlBfVTNkcFQzZUd3bkdl?oc=5",
     "oficial": false
    },
-   "publicado_em": "2026-12-01",
+   "publicado_em": "2026-12-02",
    "pode_mudar": true,
    "orgaos": [
     "detran"
