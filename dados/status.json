@@ -1,32 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-02T11:06-04:00",
- "hoje": "2026-12-02",
+ "gerado_em": "2026-12-03T13:17-04:00",
+ "hoje": "2026-12-03",
  "dias": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "eventos": [
-  {
-   "id": "7d48672c5cb1",
-   "data": "2026-12-02",
-   "nivel": "ambar",
-   "titulo": "Detran|ES divulga recesso de provas práticas e interrupção das transferências de veículos de outros estados",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "SiteBarra",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHBFNXVOYzFiMEZGSEVyaXIxQ1BFcllxR3FRQVpyWmNfSXNBM1lydDlOV3Y3eG5RdDJuRlk2RGhIVmVRRUxpV2JKbnJRREJuRVRUWThvaUhWZDlPaUxtNkpxZDA1Z2JUSUIwcGtyZG5sWHdLNEU5NXBZY1NZV1Etb25MUVFQVko4MEVmakRzbldfUWhOdFVxelAwZmthejhPeGkzRGF6cGdFWWVNUmZEMm0zbzV0NE81ZlJsTC04S2lsRlBfVTNkcFQzZUd3bkdl?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-02",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
   {
    "id": "8e901c372bdf",
    "data": "2026-12-07",
