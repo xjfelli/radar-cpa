@@ -1,32 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-04T22:54-04:00",
- "hoje": "2026-12-04",
+ "gerado_em": "2026-12-05T13:58-04:00",
+ "hoje": "2026-12-05",
  "dias": [
-  "2026-12-04",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "eventos": [
-  {
-   "id": "0bee98edd529",
-   "data": "2026-12-04",
-   "nivel": "ambar",
-   "titulo": "Profissionais da Seduc-AM encerram greve após reativação de plano de saúde",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "18 Horas | Rádio Mix Manaus",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1Zad1B4Q1BNd3M3Z0gwY3IxbzNpOEZJaGp3WWF6OU9vX1JjcE9rS3lYVlhOOXZkLUZ4YTlxbEpaTkt6R1NnQnBnbzhjYUxqTUU3V0JBWmxrTklCZFdzak5ETjBmOWZteXdheDRkLUtFWV9NQTMxSTdUWUdOa2lRbWdGRnU5eExSQkotb3dGaklvYlE4eTJoYUFXQVROOG5mX2dNcC1Hb0lvdEU?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-04",
-   "pode_mudar": true,
-   "orgaos": [
-    "seduc"
-   ]
-  },
   {
    "id": "8e901c372bdf",
    "data": "2026-12-07",
