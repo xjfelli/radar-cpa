@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-06T13:51-04:00",
+ "gerado_em": "2026-12-06T20:12-04:00",
  "hoje": "2026-12-06",
  "dias": [
   "2026-12-07",
@@ -10,40 +10,6 @@
   "2026-12-11"
  ],
  "eventos": [
-  {
-   "id": "0e0763fed768",
-   "data": "2026-12-06",
-   "nivel": "ambar",
-   "titulo": "Obra do Hospital Júlio Müller avança só 5% em 1 ano e entra 2027",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/cidades/obra-do-hospital-julio-muller-avanca-so-5-em-1-ano-e-entra-2027/867306",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-06",
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "b393b3c9411e",
-   "data": "2026-12-06",
-   "nivel": "ambar",
-   "titulo": "Obra do Hospital Júlio Müller avança só 5% em 1 ano e entra 2027",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/cidades/obra-do-hospital-julio-muller-avanca-so-5-em-1-ano-e-entra-2027/867306",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-06",
-   "pode_mudar": true,
-   "orgaos": [
-    "sinfra"
-   ]
-  },
   {
    "id": "8e901c372bdf",
    "data": "2026-12-07",
@@ -108,23 +74,6 @@
     "juizados",
     "trt",
     "mtprev"
-   ]
-  },
-  {
-   "id": "b0654590ff3e",
-   "data": "2026-12-11",
-   "nivel": "verde",
-   "titulo": "TRE fará mutirão biométrico em Sinop e mais cidades",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Só Notícias",
-    "url": "https://www.sonoticias.com.br/politica/tribunal-eleitoral-fara-mutirao-biometrico-em-sinop-e-mais-cidades/",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-06",
-   "pode_mudar": true,
-   "orgaos": [
-    "tre"
    ]
   },
   {
