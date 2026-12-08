@@ -1,32 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-07T18:50-04:00",
- "hoje": "2026-12-07",
+ "gerado_em": "2026-12-08T06:54-04:00",
+ "hoje": "2026-12-08",
  "dias": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-14"
  ],
  "eventos": [
-  {
-   "id": "8e901c372bdf",
-   "data": "2026-12-07",
-   "nivel": "vermelho",
-   "titulo": "Ponto facultativo",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
   {
    "id": "4f85235a3124",
    "data": "2026-12-08",
