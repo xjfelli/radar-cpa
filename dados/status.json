@@ -1,81 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-08T19:31-04:00",
- "hoje": "2026-12-08",
+ "gerado_em": "2026-12-09T07:18-04:00",
+ "hoje": "2026-12-09",
  "dias": [
-  "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "eventos": [
-  {
-   "id": "4f85235a3124",
-   "data": "2026-12-08",
-   "nivel": "vermelho",
-   "titulo": "Feriado municipal em Cuiabá — Nossa Senhora da Conceição",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Decreto municipal 11.585/2025 (Cuiabá)",
-    "url": "https://www.cuiaba.mt.gov.br/noticias/decreto-fixa-datas-de-feriados-pontos-facultativos-e-comemoracoes-em-cuiaba",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "cridac",
-    "seciteci",
-    "lacen",
-    "mpmt-pgj",
-    "saap",
-    "ses",
-    "sesp",
-    "iomat",
-    "seplag",
-    "setasc",
-    "detran",
-    "cge",
-    "jucemat",
-    "tce",
-    "paiaguas",
-    "tjmt",
-    "sema",
-    "secom",
-    "defensoria",
-    "tre",
-    "forum",
-    "almt",
-    "mpmt-promotorias",
-    "sinfra",
-    "seduc",
-    "jfmt",
-    "intermat",
-    "sefaz",
-    "sedec",
-    "receita",
-    "juizados",
-    "trt",
-    "mtprev"
-   ]
-  },
-  {
-   "id": "5a5664c1af9d",
-   "data": "2026-12-08",
-   "nivel": "verde",
-   "titulo": "Biometria: TRE-MT convoca eleitores para mutirão itinerante em cidades do Estado",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Terra",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVUdQZDBEc0tZdzRtMmNBR05KUmcxMmFhVkFiaXcxVVphVzl1VjJRV3c1VWcxNkpVS0V4LTNjaDRwNnFpRGdoZFJ4VDNDX29LV1RBcHE4RGxFTjhpWXVmaGNmU2NfOWZULVVleGhBcXNFTGdTX0FrbVN0WlJ1YjNuWEZVVUdhZEloRGF1aUpMVFJWSjctMkNDSndDY2ZSTDJIS0FuTzVja1BKbXFmM3FyU2xsTHZLaVZVbHZFYUx3RHZaOGFWR25jcDRBUy1vSzQtNUFYSVJMTHBaUkUzekJwbGhDUTV6SlB3bzVlQ1lEZjA?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-08",
-   "pode_mudar": true,
-   "orgaos": [
-    "tre"
-   ]
-  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
