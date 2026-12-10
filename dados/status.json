@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-09T07:18-04:00",
+ "gerado_em": "2026-12-09T22:59-04:00",
  "hoje": "2026-12-09",
  "dias": [
   "2026-12-09",
@@ -10,6 +10,42 @@
   "2026-12-15"
  ],
  "eventos": [
+  {
+   "id": "365fee458f1c",
+   "data": "2026-12-09",
+   "nivel": "verde",
+   "titulo": "Mutirão do Detran oferece serviços de CNH, veículos e vagas de emprego no sábado",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "JD1 Notícias",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3VFQXJWS1FPZUJjdzRjbFhXa2tPWUhUM0YwUHpHbWJfV0dLM0tVVTVtazhoQk9lUVRMeW81REJubmU2OV8zS2ZEbkZ1cXNBVmVscWREcGNPcDRlQWoxSkY4YXg1UG1tcGlPV25oRnNrcVJkMW9VcWxFdjJydXhSdmNLeDYxNTRWejYxRHFnbnJzQkNxTFpmb3RVeGtHN3VrTi05aUxrOGVlRzhRZ0c2R0VZS1dRTXgyOGg5b3MxT3dhdHE0cGN2Z0R3?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-09",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
+  {
+   "id": "9d6b1dc16f41",
+   "data": "2026-12-09",
+   "nivel": "ambar",
+   "titulo": "TJMT divulga juízes de plantão no recesso; veja a escala de Cuiabá e Várzea Grande",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Fatos de Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNldFaHMwakVIRlFVSEtRckgzOUp1TFZieHNQNHBMNTdFbEJZaUEwZzlpRjhnYjJ2UXlRbjFiR2cyb3JxUXNmUU5uLU5TdExzay1yNktBdWxvclNPUElXSG1NMU51V2M0bFpFZ0owckJaMHFheDNPYXhXWkgyTlRRLXg4MkpIeWdrX1F3RlJlcklhQWJOYTFad1BGNVR4RFV4NkVMMUx5b3diaTRZWkVZYVNXUXNLNWdMMU93dTlKVkpsZkl6NTdRalAxODNOQQ?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-09",
+   "pode_mudar": true,
+   "orgaos": [
+    "tjmt",
+    "forum",
+    "juizados"
+   ]
+  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
