@@ -1,49 +1,30 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-09T22:59-04:00",
- "hoje": "2026-12-09",
+ "gerado_em": "2026-12-10T22:36-04:00",
+ "hoje": "2026-12-10",
  "dias": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "eventos": [
   {
-   "id": "365fee458f1c",
-   "data": "2026-12-09",
+   "id": "47000bbb23e6",
+   "data": "2026-12-10",
    "nivel": "verde",
-   "titulo": "Mutirão do Detran oferece serviços de CNH, veículos e vagas de emprego no sábado",
+   "titulo": "Saiba onde fazer o cadastro no mutirão de biometria do TRE-MT neste fim de semana - HiperNotícias",
    "detalhe": "Notícia na imprensa — confira a fonte",
    "fonte": {
-    "nome": "JD1 Notícias",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3VFQXJWS1FPZUJjdzRjbFhXa2tPWUhUM0YwUHpHbWJfV0dLM0tVVTVtazhoQk9lUVRMeW81REJubmU2OV8zS2ZEbkZ1cXNBVmVscWREcGNPcDRlQWoxSkY4YXg1UG1tcGlPV25oRnNrcVJkMW9VcWxFdjJydXhSdmNLeDYxNTRWejYxRHFnbnJzQkNxTFpmb3RVeGtHN3VrTi05aUxrOGVlRzhRZ0c2R0VZS1dRTXgyOGg5b3MxT3dhdHE0cGN2Z0R3?oc=5",
+    "nome": "HiperNotícias - Você bem informado",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWVwLXZqNkk3b2ZYR3lSVHpjdklRMmRtcjNiZmZFTHZ3SWJUUV9NX1N1LUxtd0xhZk9IVDUyWjY3THItekdqX1o3WU5wOEs3SzZpa2xIejFiT01WQTFPUFc3dHpBSlp4Vlg3dXh2N1hteWFkODlfRHM4NnlMSnpuRHBvOWVhZE5IcFhPZ2lad205Wm9UQ0VMZy1xSVFWbW1HWUJCQlBSY1hHdWFvMU9BQmE1eTRWQjJzSGdF?oc=5",
     "oficial": false
    },
-   "publicado_em": "2026-12-09",
+   "publicado_em": "2026-12-10",
    "pode_mudar": true,
    "orgaos": [
-    "detran"
-   ]
-  },
-  {
-   "id": "9d6b1dc16f41",
-   "data": "2026-12-09",
-   "nivel": "ambar",
-   "titulo": "TJMT divulga juízes de plantão no recesso; veja a escala de Cuiabá e Várzea Grande",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Fatos de Mato Grosso",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNldFaHMwakVIRlFVSEtRckgzOUp1TFZieHNQNHBMNTdFbEJZaUEwZzlpRjhnYjJ2UXlRbjFiR2cyb3JxUXNmUU5uLU5TdExzay1yNktBdWxvclNPUElXSG1NMU51V2M0bFpFZ0owckJaMHFheDNPYXhXWkgyTlRRLXg4MkpIeWdrX1F3RlJlcklhQWJOYTFad1BGNVR4RFV4NkVMMUx5b3diaTRZWkVZYVNXUXNLNWdMMU93dTlKVkpsZkl6NTdRalAxODNOQQ?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-09",
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
+    "tre"
    ]
   },
   {
