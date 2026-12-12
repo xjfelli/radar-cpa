@@ -1,27 +1,27 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-10T22:36-04:00",
- "hoje": "2026-12-10",
+ "gerado_em": "2026-12-11T22:27-04:00",
+ "hoje": "2026-12-11",
  "dias": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "eventos": [
   {
-   "id": "47000bbb23e6",
-   "data": "2026-12-10",
+   "id": "fcb1f952f202",
+   "data": "2026-12-11",
    "nivel": "verde",
-   "titulo": "Saiba onde fazer o cadastro no mutirão de biometria do TRE-MT neste fim de semana - HiperNotícias",
+   "titulo": "Saiba onde fazer o cadastro no mutirão de biometria do TRE-MT neste fim de semana",
    "detalhe": "Notícia na imprensa — confira a fonte",
    "fonte": {
-    "nome": "HiperNotícias - Você bem informado",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWVwLXZqNkk3b2ZYR3lSVHpjdklRMmRtcjNiZmZFTHZ3SWJUUV9NX1N1LUxtd0xhZk9IVDUyWjY3THItekdqX1o3WU5wOEs3SzZpa2xIejFiT01WQTFPUFc3dHpBSlp4Vlg3dXh2N1hteWFkODlfRHM4NnlMSnpuRHBvOWVhZE5IcFhPZ2lad205Wm9UQ0VMZy1xSVFWbW1HWUJCQlBSY1hHdWFvMU9BQmE1eTRWQjJzSGdF?oc=5",
+    "nome": "AtualMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDVRYWtPend3ZU94RUdvdWxLM1E1czA0M1VzR2JIRHdYbTZpWU5PdGFqLTlBNzRGV1pNN01KVmtUSUNNdUtEbmtWUTJEZUppdW1vS1JaYnY2cmZnanhsanVaV1M0ZmFpRTMtTnRDa0dKZDVlbzkyYlRtb25EekR5cUpmU1NEbU5NUloyZU9vbThOOGZFZGNjSWpSeTZVaUFhWHY3NDdhZXpMMnFLT2J0czFxRzlaSHc?oc=5",
     "oficial": false
    },
-   "publicado_em": "2026-12-10",
+   "publicado_em": "2026-12-11",
    "pode_mudar": true,
    "orgaos": [
     "tre"
