@@ -1,15 +1,32 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-14T03:51-04:00",
- "hoje": "2026-12-14",
+ "gerado_em": "2026-12-15T02:36-04:00",
+ "hoje": "2026-12-15",
  "dias": [
-  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ],
  "eventos": [
+  {
+   "id": "89aa3e679f4c",
+   "data": "2026-12-19",
+   "nivel": "verde",
+   "titulo": "Detran-AM oferece 340 vagas em mutirão de provas práticas da CNH neste sábado (19)",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "AM POST",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTGJoSF9YTGZnSkFlYVJfeE1RVmxhdlFFRksyVEFIaXdNcGJzSkVYSmYzVEc3SURYeGhtUjE0OWpkdXdtclRsN2xvRG1ySlNJRXBxd0pqZnk3NTlfYW5WVWhWeXEtQ2NUdXZ6VlpFNGpBdWh3NHQ4eGtZbi16Q0djaFlzZUZlT2o1UTlWVENvN0pCOHZWSGtXWXJ0WjhrMXdwWk1XRTBVdW54X0xUQUF3?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-14",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
