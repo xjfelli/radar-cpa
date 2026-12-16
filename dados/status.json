@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-16T00:18-04:00",
+ "gerado_em": "2026-12-16T15:26-04:00",
  "hoje": "2026-12-16",
  "dias": [
   "2026-12-16",
@@ -11,17 +11,34 @@
  ],
  "eventos": [
   {
-   "id": "89aa3e679f4c",
-   "data": "2026-12-19",
-   "nivel": "verde",
-   "titulo": "Detran-AM oferece 340 vagas em mutirão de provas práticas da CNH neste sábado (19)",
+   "id": "9efac7e137e0",
+   "data": "2026-12-16",
+   "nivel": "ambar",
+   "titulo": "Clima é de despedida de fim de ano e término de mandato na AL",
    "detalhe": "Notícia na imprensa — confira a fonte",
    "fonte": {
-    "nome": "AM POST",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTGJoSF9YTGZnSkFlYVJfeE1RVmxhdlFFRksyVEFIaXdNcGJzSkVYSmYzVEc3SURYeGhtUjE0OWpkdXdtclRsN2xvRG1ySlNJRXBxd0pqZnk3NTlfYW5WVWhWeXEtQ2NUdXZ6VlpFNGpBdWh3NHQ4eGtZbi16Q0djaFlzZUZlT2o1UTlWVENvN0pCOHZWSGtXWXJ0WjhrMXdwWk1XRTBVdW54X0xUQUF3?oc=5",
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/colunas-e-opiniao/fogo-cruzado/clima-e-de-despedida-de-fim-de-ano-e-termino-de-mandato-na-al/868225",
     "oficial": false
    },
-   "publicado_em": "2026-12-14",
+   "publicado_em": "2026-12-16",
+   "pode_mudar": true,
+   "orgaos": [
+    "almt"
+   ]
+  },
+  {
+   "id": "fba8cf91e6cc",
+   "data": "2026-12-16",
+   "nivel": "ambar",
+   "titulo": "Detran suspenderá expediente ao público para modernizar sistema",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Diário do Amapá",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3JtdmdNdmpvOFh5MDFqYXlVbmdlSWNvZnNZazlkcjQxNzlOZHh6WDRDY01scVI5ajFkTC0yUkk2ZkVfczNhYlY1dXpvZ0J4aUdRX2ZhTXRsVHVTVDhkdmRLb2RaZ1pBMTJ6SG1qY2o5WWR6Uk00NjJqUG8wb0F0Wi1oR25WX01vY1VDUGtFVEM1bHd0QWVtc1RYLUxWNklvbndXRzJ0U3R1R2htakhSY2Z1LW0?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-16",
    "pode_mudar": true,
    "orgaos": [
     "detran"
