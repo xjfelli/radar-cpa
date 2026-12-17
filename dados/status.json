@@ -1,66 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-16T21:46-04:00",
- "hoje": "2026-12-16",
+ "gerado_em": "2026-12-17T04:25-04:00",
+ "hoje": "2026-12-17",
  "dias": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "eventos": [
-  {
-   "id": "44c7d170dad4",
-   "data": "2026-12-16",
-   "nivel": "verde",
-   "titulo": "Manutenção no sistema do Detran-RJ provoca adiamento de mutirão para emissão da nova identidade em Macaé",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Clique Diário",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTNTNk43YTNtYmxrTWRYYXhTVmV6Q2lZTThBRVIwbEIwMEVsWGFlVUQyUnpabzRnZ2F3aG5faWhmOWRtN3ZoQzdwZlRnTVd4dURSTnljdDVpYkNaMU5CbGl0Q2JBYVR2b3ZoZ0hnbFN2VXBVZUxuaHRHTTFvNkF1eEN2RDdSRllnTWJ3Z19qb3czQmlvalQyY1J5YzdacHVhUl9ER3FidkE2VUNfd3JERmRZTURmN0J6YWd6TkppbnJkaFZaX243TXRNQ01kSUlFUHlzMdIB2gFBVV95cUxQVXVQOTNPTjgzZVNheENiOFg3dVpOdFlObzluU3U0WUhPVUZyYm5wMTlHeHVDbTctSXd5dE9UN3dyTHpsQnJGcHYwZU00amJiWXBSTGpralFCcG1ieXFiTlJUQkIyTlZpVnNRZ1RuNjZ3d19BdUMwajhneUZWX19aeWJ6OUFVM3d3RVQxWHdqWk1UX2hPWEJ5UXVxanBHTW5SNHZ0bmZZMWdMeWNGOFg5WkN0bFFVc0JUM2s5Sjlmalp2cWI0emRoeUE3VjR0SVF6VkN5eWNqNjVSUQ?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-16",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
-  {
-   "id": "9efac7e137e0",
-   "data": "2026-12-16",
-   "nivel": "ambar",
-   "titulo": "Clima é de despedida de fim de ano e término de mandato na AL",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/colunas-e-opiniao/fogo-cruzado/clima-e-de-despedida-de-fim-de-ano-e-termino-de-mandato-na-al/868225",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-16",
-   "pode_mudar": true,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "fba8cf91e6cc",
-   "data": "2026-12-16",
-   "nivel": "ambar",
-   "titulo": "Detran suspenderá expediente ao público para modernizar sistema",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Diário do Amapá",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3JtdmdNdmpvOFh5MDFqYXlVbmdlSWNvZnNZazlkcjQxNzlOZHh6WDRDY01scVI5ajFkTC0yUkk2ZkVfczNhYlY1dXpvZ0J4aUdRX2ZhTXRsVHVTVDhkdmRLb2RaZ1pBMTJ6SG1qY2o5WWR6Uk00NjJqUG8wb0F0Wi1oR25WX01vY1VDUGtFVEM1bHd0QWVtc1RYLUxWNklvbndXRzJ0U3R1R2htakhSY2Z1LW0?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-16",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
