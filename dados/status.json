@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-17T04:25-04:00",
+ "gerado_em": "2026-12-17T11:48-04:00",
  "hoje": "2026-12-17",
  "dias": [
   "2026-12-17",
@@ -10,6 +10,57 @@
   "2026-12-23"
  ],
  "eventos": [
+  {
+   "id": "2348cbbdd507",
+   "data": "2026-12-20",
+   "nivel": "ambar",
+   "titulo": "Pivetta e ALMT travam guerra no STF por emendas de 2027",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/pivetta-e-almt-travam-guerra-no-stf-por-emendas-de-2027/868301",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-17",
+   "pode_mudar": true,
+   "orgaos": [
+    "paiaguas"
+   ]
+  },
+  {
+   "id": "418f9a3ac1b6",
+   "data": "2026-12-20",
+   "nivel": "ambar",
+   "titulo": "Pivetta e ALMT travam guerra no STF por emendas de 2027",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/pivetta-e-almt-travam-guerra-no-stf-por-emendas-de-2027/868301",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-17",
+   "pode_mudar": true,
+   "orgaos": [
+    "tce"
+   ]
+  },
+  {
+   "id": "6bb122a1a4d5",
+   "data": "2026-12-20",
+   "nivel": "ambar",
+   "titulo": "Pivetta e ALMT travam guerra no STF por emendas de 2027",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/pivetta-e-almt-travam-guerra-no-stf-por-emendas-de-2027/868301",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-17",
+   "pode_mudar": true,
+   "orgaos": [
+    "almt"
+   ]
+  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
