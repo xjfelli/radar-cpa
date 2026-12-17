@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-16T15:26-04:00",
+ "gerado_em": "2026-12-16T21:46-04:00",
  "hoje": "2026-12-16",
  "dias": [
   "2026-12-16",
@@ -10,6 +10,23 @@
   "2026-12-22"
  ],
  "eventos": [
+  {
+   "id": "44c7d170dad4",
+   "data": "2026-12-16",
+   "nivel": "verde",
+   "titulo": "Manutenção no sistema do Detran-RJ provoca adiamento de mutirão para emissão da nova identidade em Macaé",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Clique Diário",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTNTNk43YTNtYmxrTWRYYXhTVmV6Q2lZTThBRVIwbEIwMEVsWGFlVUQyUnpabzRnZ2F3aG5faWhmOWRtN3ZoQzdwZlRnTVd4dURSTnljdDVpYkNaMU5CbGl0Q2JBYVR2b3ZoZ0hnbFN2VXBVZUxuaHRHTTFvNkF1eEN2RDdSRllnTWJ3Z19qb3czQmlvalQyY1J5YzdacHVhUl9ER3FidkE2VUNfd3JERmRZTURmN0J6YWd6TkppbnJkaFZaX243TXRNQ01kSUlFUHlzMdIB2gFBVV95cUxQVXVQOTNPTjgzZVNheENiOFg3dVpOdFlObzluU3U0WUhPVUZyYm5wMTlHeHVDbTctSXd5dE9UN3dyTHpsQnJGcHYwZU00amJiWXBSTGpralFCcG1ieXFiTlJUQkIyTlZpVnNRZ1RuNjZ3d19BdUMwajhneUZWX19aeWJ6OUFVM3d3RVQxWHdqWk1UX2hPWEJ5UXVxanBHTW5SNHZ0bmZZMWdMeWNGOFg5WkN0bFFVc0JUM2s5Sjlmalp2cWI0emRoeUE3VjR0SVF6VkN5eWNqNjVSUQ?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-16",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
   {
    "id": "9efac7e137e0",
    "data": "2026-12-16",
