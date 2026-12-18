@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-18T01:20-04:00",
+ "gerado_em": "2026-12-18T11:45-04:00",
  "hoje": "2026-12-18",
  "dias": [
   "2026-12-18",
@@ -10,6 +10,40 @@
   "2026-12-24"
  ],
  "eventos": [
+  {
+   "id": "4a5371fc2321",
+   "data": "2026-12-18",
+   "nivel": "ambar",
+   "titulo": "Recesso estadual no Paraná: Detran fecha nesta sexta (18), Receita e Jucepar param até 4 de janeiro e hospitais seguem abertos",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Folha de Curitiba",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1R2VVdNTEdXSEZFdU5sdEtockRoTFhySjFTTmcxRTV4WEFhZFU1TmhwbWpZSGg5dHNydFNJM3UteDYtLUdJc2Y2dzRWRUgzeUFYMGMtLVpNQ2JDbFdoV0wwNXlOdWxsNC1rbGFBVzljVEhma0RWNXgwZmJMcThKN2pQR2Y?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-18",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
+  {
+   "id": "7ccc9922cd13",
+   "data": "2026-12-19",
+   "nivel": "ambar",
+   "titulo": "Justiça Eleitoral inicia recesso forense a partir de sábado (19/12)",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd3UtRmxxZXZjQ1ZZc05HZUdqcUJHaS1pWlg0QW5zTnNEdDJtUEJINFJFSU9BTXJPaGtFTDliVkczS2tBZVpIQ2VrWHg0LUNnZGdXVFIxdXh0TkliNU9SZzdVRXB3VHpsMmFjc3V0SWFVM0FmZ2Y4aHY0aTJrRUpWbDdqRVR1MzBFb3VDa1RtOVdFR1hDTjkxSHFSMDZsbDNqSWVFYjdma3hxcDRJOHBEYmFtX3JaOGtsbkE4b0dZLUV1dS1I?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-18",
+   "pode_mudar": true,
+   "orgaos": [
+    "tre"
+   ]
+  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
@@ -1345,25 +1379,6 @@
    "pode_mudar": false,
    "orgaos": [
     "jfmt"
-   ]
-  },
-  {
-   "id": "7ae24de65e5b",
-   "data": "2027-01-06",
-   "nivel": "ambar",
-   "titulo": "TJMT entra em recesso na próxima semana e retoma atendimento em 6 de janeiro",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Midia Jur",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHk1SURhZEZaWUxOMGRKYlh6SGJaYjNhWWQxTExWQWY0U3BRakVBYkE3aW9maW1seWt2Z3cycjRJVy1lZ3p3QTY1cWtYTEhJN1hxMVBDZm1RU25hNTRxTWt1RDdzOHhhZTdFeHBiUTd4bVNCUmJvaXhpZmhoSDRoeElza2YtUFB6RjV3czlCZFdrdU9fVk9fNWRiaFNlOERQSFZMLWdFRVJjTW5fSnZmRnFOWld6em9mV1lLVzkxMnN4WkNWU0E?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-15",
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
    ]
   },
   {
