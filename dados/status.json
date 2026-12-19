@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-19T01:09-04:00",
+ "gerado_em": "2026-12-19T10:58-04:00",
  "hoje": "2026-12-19",
  "dias": [
   "2026-12-21",
@@ -10,6 +10,40 @@
   "2026-12-25"
  ],
  "eventos": [
+  {
+   "id": "09f4a89bbb3a",
+   "data": "2026-12-19",
+   "nivel": "verde",
+   "titulo": "Detran-MG realiza mutirão para agilizar emissão e renovação da CNH de pessoas com deficiência",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Sucesso FM",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVW56YlVURlJSSXJwLVpMcXRQRFFWMVJIdGw3VWZwNGl0VlA3QzBCUkdDNlV2dllKSVJ0WXZWUlFUbjhHaUZKa1ROcUVIM29PSHN5ZlhKUThPc0pGNmR2bERuc3FPMnFfeWJoWGJvdmNCSGZseW9mZkpubXJndkZpbzlUZFYzZjdkMkhj?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-19",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
+  {
+   "id": "661d0f3746ff",
+   "data": "2026-12-19",
+   "nivel": "ambar",
+   "titulo": "TCE-MT informa diretrizes para período de recesso",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "noveen.com.br",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQkdMRk9McHlDNUNtRkw3NVRxcC1lRmpROVVaT2N6Qmx6eVQzUHJfLWlYRzFIMWZtak42TWF2NnllTmpvNmw1SDltSXJheVhUanlVMURCdFFlTVJXMm8zQ28xRVBCS1ZvQmhYSDZUc2hVd1ZXelBZMm5KNExTQzlpLUdmQXZDS0JjVTRXY2EzVGEyWWU1V3RwZXozWDF2RHFIQ1RTRg?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-19",
+   "pode_mudar": true,
+   "orgaos": [
+    "tce"
+   ]
+  },
   {
    "id": "0607d9050ace",
    "data": "2026-12-20",
