@@ -1,67 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-18T17:57-04:00",
- "hoje": "2026-12-18",
+ "gerado_em": "2026-12-19T01:09-04:00",
+ "hoje": "2026-12-19",
  "dias": [
-  "2026-12-18",
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "eventos": [
-  {
-   "id": "368f02332482",
-   "data": "2026-12-18",
-   "nivel": "ambar",
-   "titulo": "MPMT muda horário de atendimento no recesso; 11 municípios começam às 7h",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "JBNEWS",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTW51ejFkUk52d1RQdUpRUjRxVWlIeFRPdnhnTGZiRWpwcTJkVFZrUHc4NFVFdHdFanR5SEk3Z3kybjM5MjZqQ3I3QmxET0pqZEtnUnMzNzNNYzFTYUFaMG9GQnVBWmV0bnpUaXlKN0xuQUF2d1d3VzhFRzhPa0VQNEJGeVpmWE82YnBWRW9vbWtVTzViS2paZkxn?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-18",
-   "pode_mudar": true,
-   "orgaos": [
-    "mpmt-pgj",
-    "mpmt-promotorias"
-   ]
-  },
-  {
-   "id": "4a5371fc2321",
-   "data": "2026-12-18",
-   "nivel": "ambar",
-   "titulo": "Recesso estadual no Paraná: Detran fecha nesta sexta (18), Receita e Jucepar param até 4 de janeiro e hospitais seguem abertos",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Folha de Curitiba",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1R2VVdNTEdXSEZFdU5sdEtockRoTFhySjFTTmcxRTV4WEFhZFU1TmhwbWpZSGg5dHNydFNJM3UteDYtLUdJc2Y2dzRWRUgzeUFYMGMtLVpNQ2JDbFdoV0wwNXlOdWxsNC1rbGFBVzljVEhma0RWNXgwZmJMcThKN2pQR2Y?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-18",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
-  {
-   "id": "70f9c0b235de",
-   "data": "2026-12-18",
-   "nivel": "verde",
-   "titulo": "Mutirão do Detran-MG realiza 135 avaliações para CNH de pessoas com deficiência em BH",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Impactto News",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVHkzSkRVNldtTDRxamI2UEdoajdadHN6MWpPendHRFlKUE5vVU1XT3ZoT3lRbm4xc0lfaVdHRmZWRGlPUzUzVHNsdXlaY1liWUEyTm52OXhQbjBrRzB5NVY2aHpaX0k0S05BTHEtZVJMY1RINVh6dnpfVzgtUm1pWjJWSU0zWlpqRW01bEJ1d2UxZnFlM2Jzc0M3VTQ4OFNUbFh6N0g5WjlnSmNZRHpEUDg1VTRybkllRU90OHVvNFp5SzFkUTFDNg?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-18",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
   {
    "id": "0607d9050ace",
    "data": "2026-12-20",
