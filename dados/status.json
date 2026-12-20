@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-20T00:57-04:00",
+ "gerado_em": "2026-12-20T11:14-04:00",
  "hoje": "2026-12-20",
  "dias": [
   "2026-12-21",
@@ -10,23 +10,6 @@
   "2026-12-25"
  ],
  "eventos": [
-  {
-   "id": "0607d9050ace",
-   "data": "2026-12-20",
-   "nivel": "ambar",
-   "titulo": "Justiça Eleitoral inicia recesso forense a partir de domingo (20/12)",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Tribunal Regional Eleitoral de Mato Grosso",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnNOTWhNSjMxODBYUnJMY1RxUjdsVUNaZXNaZEEycUMyUG40el84UlQ0OXRNaHFHNEYwc3ZldTJtZkR4YzJQLXlQczA3b00tOTk4dEpWWmNOY2lYaTlLc05hMUVBRS1Wbnh2ZDIwVHpMa1dVdjA2OUpvMWNEcG1leFprY3NRZHZEUHRfVlFlQjIxUXpXbmNrVjdJMjY5akU5bWxkSVE5RDB4T1laQ01TVkRncElBYTZWYk9mMEtDS0pzcVJyTVE?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-18",
-   "pode_mudar": true,
-   "orgaos": [
-    "tre"
-   ]
-  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
@@ -1390,8 +1373,8 @@
   },
   {
    "nome": "Google Notícias",
-   "ok": true,
-   "erro": null
+   "ok": false,
+   "erro": "HTTPError"
   },
   {
    "nome": "g1 MT",
