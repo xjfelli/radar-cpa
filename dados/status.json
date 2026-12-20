@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-20T11:14-04:00",
+ "gerado_em": "2026-12-20T15:20-04:00",
  "hoje": "2026-12-20",
  "dias": [
   "2026-12-21",
@@ -10,6 +10,57 @@
   "2026-12-25"
  ],
  "eventos": [
+  {
+   "id": "0607d9050ace",
+   "data": "2026-12-20",
+   "nivel": "ambar",
+   "titulo": "Justiça Eleitoral inicia recesso forense a partir de domingo (20/12)",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnNOTWhNSjMxODBYUnJMY1RxUjdsVUNaZXNaZEEycUMyUG40el84UlQ0OXRNaHFHNEYwc3ZldTJtZkR4YzJQLXlQczA3b00tOTk4dEpWWmNOY2lYaTlLc05hMUVBRS1Wbnh2ZDIwVHpMa1dVdjA2OUpvMWNEcG1leFprY3NRZHZEUHRfVlFlQjIxUXpXbmNrVjdJMjY5akU5bWxkSVE5RDB4T1laQ01TVkRncElBYTZWYk9mMEtDS0pzcVJyTVE?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-18",
+   "pode_mudar": true,
+   "orgaos": [
+    "tre"
+   ]
+  },
+  {
+   "id": "706fc9cbbb26",
+   "data": "2026-12-20",
+   "nivel": "verde",
+   "titulo": "Detran-MG realiza mutirão e amplia atendimento para CNH de pessoas - RCWTV",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "RCWTV - Notícias de Juiz de Fora e Região",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWpIUnNZc2d0UDEtcFlPd3BSTEthV2lnczFfVWkwam1zcDVCSHRqa2x0UjRRZEZXQlB3SGd0SVNJZzl0Z0o2aVJuNk03YmpDU2d0NWJ0djFlc1Rfd3R5b01YX2hmV2tWcHhmSnlzMDNmWF9tTEdWZVl1LVBveU1VVDNTcUtQVTBFUlJPd2hiUTlLUWMxUGFHSHFrUkMzZHZzakhz0gGjAUFVX3lxTE9VakhSc1lzZ3RQMS1wWU93cFJMS2FXaWdzMV9VaTBqbXNwNUJIdGprbHRSNFFkRldCUHdIZ3RJU0lnOXRnSjZpUm42TTdiakNTZ3Q1YnR2MWVzVF93dHlvTVhfaGZXa1ZweGZKeXMwM2ZYX21MR1ZlWXUtUG95TVVUM1NxS1BVMEVSUk93aGJROUtRYzFQYUdIcWtSQzNkdnNqSHM?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-20",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
+   ]
+  },
+  {
+   "id": "93a76f475262",
+   "data": "2026-12-20",
+   "nivel": "ambar",
+   "titulo": "Justiça Federal entra em recesso em MT; veja como acionar o plantão",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Fatos de Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0l0UFZCVWJJNmp1VFEwRzV0bVF2MWpoc01FWDdVWW9uOHdvcHVhSXpYZUNqdzNVTTZSbHhfWF84UE5XYklPeGxGTVI5U3VhRnMwUlR4cXR1eU9oS1BZSEhhX2pORXBTSHU3Y1YwWTRBTGdLM01FMzRzZ1RJbWdUSldmSHYxbVR5WHg0dWg2WkNYS1Q4cW8zVFRFejE0bmd6eDQ5YVdVbkRoWklib2xncVR1MmhFSElmaUE?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-20",
+   "pode_mudar": true,
+   "orgaos": [
+    "jfmt"
+   ]
+  },
   {
    "id": "132365dfb0f9",
    "data": "2026-12-21",
@@ -62,6 +113,43 @@
    ]
   },
   {
+   "id": "4b69ccc3d259",
+   "data": "2026-12-21",
+   "nivel": "ambar",
+   "titulo": "AL vota orçamento e reforma do Estado em sessão nesta segunda",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/al-vota-orcamento-e-reforma-do-estado-em-sessao-nesta-segunda/868249",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-20",
+   "pode_mudar": true,
+   "orgaos": [
+    "cridac",
+    "seciteci",
+    "lacen",
+    "saap",
+    "ses",
+    "sesp",
+    "iomat",
+    "seplag",
+    "setasc",
+    "detran",
+    "cge",
+    "jucemat",
+    "paiaguas",
+    "sema",
+    "secom",
+    "sinfra",
+    "seduc",
+    "intermat",
+    "sefaz",
+    "sedec",
+    "mtprev"
+   ]
+  },
+  {
    "id": "5e86d6066208",
    "data": "2026-12-21",
    "nivel": "vermelho",
@@ -95,6 +183,23 @@
     "tjmt",
     "forum",
     "juizados"
+   ]
+  },
+  {
+   "id": "97b9c3adc2c5",
+   "data": "2026-12-21",
+   "nivel": "ambar",
+   "titulo": "AL vota orçamento e reforma do Estado em sessão nesta segunda",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/al-vota-orcamento-e-reforma-do-estado-em-sessao-nesta-segunda/868249",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-20",
+   "pode_mudar": true,
+   "orgaos": [
+    "almt"
    ]
   },
   {
@@ -1373,8 +1478,8 @@
   },
   {
    "nome": "Google Notícias",
-   "ok": false,
-   "erro": "HTTPError"
+   "ok": true,
+   "erro": null
   },
   {
    "nome": "g1 MT",
