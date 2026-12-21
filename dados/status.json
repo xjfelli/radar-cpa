@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-21T04:51-04:00",
+ "gerado_em": "2026-12-21T14:55-04:00",
  "hoje": "2026-12-21",
  "dias": [
   "2026-12-21",
@@ -62,43 +62,6 @@
    ]
   },
   {
-   "id": "4b69ccc3d259",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "AL vota orçamento e reforma do Estado em sessão nesta segunda",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/al-vota-orcamento-e-reforma-do-estado-em-sessao-nesta-segunda/868249",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-20",
-   "pode_mudar": true,
-   "orgaos": [
-    "cridac",
-    "seciteci",
-    "lacen",
-    "saap",
-    "ses",
-    "sesp",
-    "iomat",
-    "seplag",
-    "setasc",
-    "detran",
-    "cge",
-    "jucemat",
-    "paiaguas",
-    "sema",
-    "secom",
-    "sinfra",
-    "seduc",
-    "intermat",
-    "sefaz",
-    "sedec",
-    "mtprev"
-   ]
-  },
-  {
    "id": "5e86d6066208",
    "data": "2026-12-21",
    "nivel": "vermelho",
@@ -135,23 +98,6 @@
    ]
   },
   {
-   "id": "97b9c3adc2c5",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "AL vota orçamento e reforma do Estado em sessão nesta segunda",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/al-vota-orcamento-e-reforma-do-estado-em-sessao-nesta-segunda/868249",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-20",
-   "pode_mudar": true,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
    "id": "c2fb1e34ac9e",
    "data": "2026-12-21",
    "nivel": "vermelho",
@@ -166,6 +112,25 @@
    "pode_mudar": false,
    "orgaos": [
     "almt"
+   ]
+  },
+  {
+   "id": "de17a9ecef73",
+   "data": "2026-12-21",
+   "nivel": "ambar",
+   "titulo": "TJ determina retorno de Maninho à presidência da AMM, mas limita poderes",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/judiciario/tj-determina-retorno-de-maninho-a-presidencia-da-amm-mas-limita-poderes/868664",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "tjmt",
+    "forum",
+    "juizados"
    ]
   },
   {
@@ -944,6 +909,23 @@
    "pode_mudar": false,
    "orgaos": [
     "tre"
+   ]
+  },
+  {
+   "id": "6439b642ba7c",
+   "data": "2026-12-30",
+   "nivel": "verde",
+   "titulo": "Desenvolve MT prorroga mutirão de renegociação até 30 de dezembro",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "O Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGpZS1FFVGIycWhrUEVQV2NjXy1pS3VmeFRoR21tUkthYVFCRktHbjVpdVBuV0YyWEVaOXFtN0Y4TlEzUk9OWFAwdnB3NldrOEgzSXF5bERLOXRRaDRhU0JWbGlJZkRpaHdHRmxqbzRLNGpYcU1jN3RndFI3S254Q2c3dlluQkdaMXhubDQ0WDlzRi13?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "sedec"
    ]
   },
   {
