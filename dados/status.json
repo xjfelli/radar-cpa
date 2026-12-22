@@ -1,170 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-21T22:40-04:00",
- "hoje": "2026-12-21",
+ "gerado_em": "2026-12-22T12:44-04:00",
+ "hoje": "2026-12-22",
  "dias": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-28"
  ],
  "eventos": [
-  {
-   "id": "132365dfb0f9",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "Recesso do TCE-MT",
-   "detalhe": "Recesso até 29/01 (fonte secundária)",
-   "fonte": {
-    "nome": "TCE-MT — recesso (fonte secundária)",
-    "url": "https://www.tce.mt.gov.br/legislacoes/portarias",
-    "oficial": false
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "1f5147695857",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "ALMT encerra atividades legislativas e entra em recesso parlamentar",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Notícia Max",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRldGTm9qdmxkMjc5TGRaWnM0cEl2eFhoRk0wTUoyQndnTllZSlZKcWh5aS1lVkIzMXpySDBNRTYzR1QtQVdfUjVBMEFRaHVfRUxqX0xsRHUybGVOVWpKblVyYXZvaXVWWHRDN0lOOExZUVc4Snk2NlJTVUFHQjQwQlpROU9NNS1CUEV0ODBRWHJFUGNkdWV4M2FNcHByYkdtNU84ZENNanNLWUxpTTdKQVh0YTB5d3poamhN?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "20a5848fbf4a",
-   "data": "2026-12-21",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça Federal",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "jfmt"
-   ]
-  },
-  {
-   "id": "2d15a45ff011",
-   "data": "2026-12-21",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça do Trabalho",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "trt"
-   ]
-  },
-  {
-   "id": "5e86d6066208",
-   "data": "2026-12-21",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Justiça Eleitoral",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "TRE-MT — Portarias 358/2026 e 511/2025",
-    "url": "https://www.tre-mt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "tre"
-   ]
-  },
-  {
-   "id": "6709b00e07b1",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "Recesso forense — só plantão (padrão dos anos anteriores)",
-   "detalhe": "Datas de 2026/27 ainda não confirmadas",
-   "fonte": {
-    "nome": "TJMT — Portaria 1.254/2026",
-    "url": "https://www.tjmt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
-  {
-   "id": "6c0be583b861",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "No recesso, Fórum de Cuiabá só emite certidão negativa com prova de urgência; pedido é feito por WhatsApp",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Fatos de Mato Grosso",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPN21XdS1rT0tQUklPTTZZNFItMjR4OHdYbGNOeHN1LXFBRU0tbUY5bjdEVi12REdUVzR4elFBRDRGZVFGdmhZSGRmOWJYTjFaSHJuZGlPdzVqbENEdjRMajN3WnplcTUwYTJTOE1tZHZQNHRRSXk0YW1QM21mZzB1Y2JSV2hyRXZBTjU2VmhsZ0tOMmEtcDFQS2hHSmpEN1RPU3J0SlJ6MHpMOERFX2RBNVF6WWNXX3hfOWdBaUcyQjNTOFlUSXBmQjdPbzY2Ykg1YV9zd3g1V3JBSEg3akNBd0MxSzhzRjRhaFQ0?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "forum"
-   ]
-  },
-  {
-   "id": "c2fb1e34ac9e",
-   "data": "2026-12-21",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Assembleia Legislativa",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "d70cb08079e2",
-   "data": "2026-12-21",
-   "nivel": "ambar",
-   "titulo": "Recesso no Paraná altera horários do Detran, Copel, Sanepar e outros serviços no Natal e Ano-Novo",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Portal Cambé",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOEhzY1E2ZGpZdk1Danp6cjJxMG1rY1NZMXRoSldQYllFYkhiZ2Jiamk1VnhoRFBsbWdVbnRaSDl1c1FpRDVSWHBHZnBPNTNQOTI5NmlBQVM3ZmxWdkM3UjdKZ2Ytek9VNVRnYVJSUExWSURYa3NYX1JwdVhGY1p5aFJrYmxBaU5BUE9zekxHTFV2a2ZMXzIxM19ra0VyRy1uWEVlQ2JyRDlRbEdEczRuQThmOF8wQXB5bEtQcFNYVl8?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
   {
    "id": "1be7857a5118",
    "data": "2026-12-22",
@@ -195,6 +40,23 @@
    },
    "publicado_em": null,
    "pode_mudar": false,
+   "orgaos": [
+    "almt"
+   ]
+  },
+  {
+   "id": "5ed93d860fce",
+   "data": "2026-12-22",
+   "nivel": "ambar",
+   "titulo": "ALMT aprova pacote de projetos de Pivetta antes do recesso parlamentar",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "CBN Cuiabá",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnMtalowQ3dGY1QyVjZmZkhSZUJnamw4b3pxNmxScDFpeFlsWW1oZXNic0lPV2FWZndZb0tON3JVcENwWFFqWlBHS21qUmxELVVaVEl6Q0R4Qm1vd2V3X09vQXZWeGRGeF9KUndHS2tyWEo4ZHRxeEFESnhtU2tmVTV2eUxONmU5QXlyMUR3ODhmY2JERkhrT2Q5VkdrcERQLUlYa0EwSXJ4WkpndVN3Wg?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-22",
+   "pode_mudar": true,
    "orgaos": [
     "almt"
    ]
@@ -944,23 +806,6 @@
    ]
   },
   {
-   "id": "6439b642ba7c",
-   "data": "2026-12-30",
-   "nivel": "verde",
-   "titulo": "Desenvolve MT prorroga mutirão de renegociação até 30 de dezembro",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "O Mato Grosso",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGpZS1FFVGIycWhrUEVQV2NjXy1pS3VmeFRoR21tUkthYVFCRktHbjVpdVBuV0YyWEVaOXFtN0Y4TlEzUk9OWFAwdnB3NldrOEgzSXF5bERLOXRRaDRhU0JWbGlJZkRpaHdHRmxqbzRLNGpYcU1jN3RndFI3S254Q2c3dlluQkdaMXhubDQ0WDlzRi13?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "sedec"
-   ]
-  },
-  {
    "id": "67ef5f3ad73e",
    "data": "2026-12-30",
    "nivel": "ambar",
@@ -994,6 +839,23 @@
    "pode_mudar": true,
    "orgaos": [
     "tce"
+   ]
+  },
+  {
+   "id": "85bf242c9fe3",
+   "data": "2026-12-30",
+   "nivel": "verde",
+   "titulo": "Desenvolve MT prorroga mutirão de renegociação de dívidas até 30 de dezembro",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Página 1 MT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHBkSjk1TG53TnVxcTVnTEpzdkphZzJ5cUE5b0k4eU53a2F4ZllOR1I2cjluQklPNGhMT0lQa0xHUmNpdFExSldXTWJvRjVXYU5FeFhSVFc4T1NrSzRINEdtQ1h1Vjc4aDNUOHFLUUlIS1AxdktNR1dUcUx3OE43YzViS2lFYzdKcFJCcnl4WXRXMC1LQWkxU2pYS2pjTlE0RFJrbHZkWWZWeEFmalF3QQ?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "sedec"
    ]
   },
   {
@@ -1413,6 +1275,23 @@
    "pode_mudar": false,
    "orgaos": [
     "jfmt"
+   ]
+  },
+  {
+   "id": "3e96a91a4dce",
+   "data": "2027-01-06",
+   "nivel": "ambar",
+   "titulo": "ALMT entra em recesso e volta em 6 de janeiro para a posse de Pivetta",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Repórter MT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFNCWVhJUmU0Q3pNNThjbU1RanFWWHU3NWU3OXBqbmhIU3NmaWJTQWY1MGxUNGhpN1VFV1NBWWxKZjlraHprTG1LeTdVU2dJR1ZsX0ItY1NmdGFUSXZ0MTI1U3huTUVac243WnFBTWV5TjVwcjFRNlBnTlhMMUlqeXRBN3RkRnBxSzc5R3JPdnQ0SW1FaEQ3WFMyT05zOFRuNGJvUDducFVIdlZmb21MeWxRYkQwaFk?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "almt"
    ]
   },
   {
