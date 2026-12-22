@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-21T14:55-04:00",
+ "gerado_em": "2026-12-21T22:40-04:00",
  "hoje": "2026-12-21",
  "dias": [
   "2026-12-21",
@@ -25,6 +25,23 @@
    "pode_mudar": true,
    "orgaos": [
     "tce"
+   ]
+  },
+  {
+   "id": "1f5147695857",
+   "data": "2026-12-21",
+   "nivel": "ambar",
+   "titulo": "ALMT encerra atividades legislativas e entra em recesso parlamentar",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Notícia Max",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRldGTm9qdmxkMjc5TGRaWnM0cEl2eFhoRk0wTUoyQndnTllZSlZKcWh5aS1lVkIzMXpySDBNRTYzR1QtQVdfUjVBMEFRaHVfRUxqX0xsRHUybGVOVWpKblVyYXZvaXVWWHRDN0lOOExZUVc4Snk2NlJTVUFHQjQwQlpROU9NNS1CUEV0ODBRWHJFUGNkdWV4M2FNcHByYkdtNU84ZENNanNLWUxpTTdKQVh0YTB5d3poamhN?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "almt"
    ]
   },
   {
@@ -98,6 +115,23 @@
    ]
   },
   {
+   "id": "6c0be583b861",
+   "data": "2026-12-21",
+   "nivel": "ambar",
+   "titulo": "No recesso, Fórum de Cuiabá só emite certidão negativa com prova de urgência; pedido é feito por WhatsApp",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Fatos de Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPN21XdS1rT0tQUklPTTZZNFItMjR4OHdYbGNOeHN1LXFBRU0tbUY5bjdEVi12REdUVzR4elFBRDRGZVFGdmhZSGRmOWJYTjFaSHJuZGlPdzVqbENEdjRMajN3WnplcTUwYTJTOE1tZHZQNHRRSXk0YW1QM21mZzB1Y2JSV2hyRXZBTjU2VmhsZ0tOMmEtcDFQS2hHSmpEN1RPU3J0SlJ6MHpMOERFX2RBNVF6WWNXX3hfOWdBaUcyQjNTOFlUSXBmQjdPbzY2Ykg1YV9zd3g1V3JBSEg3akNBd0MxSzhzRjRhaFQ0?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "forum"
+   ]
+  },
+  {
    "id": "c2fb1e34ac9e",
    "data": "2026-12-21",
    "nivel": "vermelho",
@@ -115,22 +149,20 @@
    ]
   },
   {
-   "id": "de17a9ecef73",
+   "id": "d70cb08079e2",
    "data": "2026-12-21",
    "nivel": "ambar",
-   "titulo": "TJ determina retorno de Maninho à presidência da AMM, mas limita poderes",
+   "titulo": "Recesso no Paraná altera horários do Detran, Copel, Sanepar e outros serviços no Natal e Ano-Novo",
    "detalhe": "Notícia na imprensa — confira a fonte",
    "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/judiciario/tj-determina-retorno-de-maninho-a-presidencia-da-amm-mas-limita-poderes/868664",
+    "nome": "Portal Cambé",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOEhzY1E2ZGpZdk1Danp6cjJxMG1rY1NZMXRoSldQYllFYkhiZ2Jiamk1VnhoRFBsbWdVbnRaSDl1c1FpRDVSWHBHZnBPNTNQOTI5NmlBQVM3ZmxWdkM3UjdKZ2Ytek9VNVRnYVJSUExWSURYa3NYX1JwdVhGY1p5aFJrYmxBaU5BUE9zekxHTFV2a2ZMXzIxM19ra0VyRy1uWEVlQ2JyRDlRbEdEczRuQThmOF8wQXB5bEtQcFNYVl8?oc=5",
     "oficial": false
    },
    "publicado_em": "2026-12-21",
    "pode_mudar": true,
    "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
+    "detran"
    ]
   },
   {
