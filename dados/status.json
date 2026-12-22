@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-22T12:44-04:00",
+ "gerado_em": "2026-12-22T19:04-04:00",
  "hoje": "2026-12-22",
  "dias": [
   "2026-12-22",
@@ -45,23 +45,6 @@
    ]
   },
   {
-   "id": "5ed93d860fce",
-   "data": "2026-12-22",
-   "nivel": "ambar",
-   "titulo": "ALMT aprova pacote de projetos de Pivetta antes do recesso parlamentar",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "CBN Cuiabá",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnMtalowQ3dGY1QyVjZmZkhSZUJnamw4b3pxNmxScDFpeFlsWW1oZXNic0lPV2FWZndZb0tON3JVcENwWFFqWlBHS21qUmxELVVaVEl6Q0R4Qm1vd2V3X09vQXZWeGRGeF9KUndHS2tyWEo4ZHRxeEFESnhtU2tmVTV2eUxONmU5QXlyMUR3ODhmY2JERkhrT2Q5VkdrcERQLUlYa0EwSXJ4WkpndVN3Wg?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-22",
-   "pode_mudar": true,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
    "id": "5fecfe4b3bc4",
    "data": "2026-12-22",
    "nivel": "vermelho",
@@ -93,6 +76,23 @@
    "pode_mudar": true,
    "orgaos": [
     "tce"
+   ]
+  },
+  {
+   "id": "93511e264d33",
+   "data": "2026-12-22",
+   "nivel": "ambar",
+   "titulo": "ALMT aprova Orçamento de 2027 de MT, de R$ 45,19 bilhões, e entra em recesso",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Página 1 MT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE8wdkNBQzV1c2xQeUJwMFNkVm5PblNKMXlrMjdJTHE2eko4Q3pueHNTLXE3VjdJVkZPR0xJUEd4UDF1b0VWZTBuLUU5ekFvV0FUWHF6LUNBNVpUd3dqVmRkcm42NEU0dGkyQy1oam03UW1pMi16RjdiU205dm1CVU9oN2RkLUVlUzU2M0FQZjZ2S1FwWldaZ1JfaklnWDBLbmhZZm1abm1vRElx?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-22",
+   "pode_mudar": true,
+   "orgaos": [
+    "almt"
    ]
   },
   {
