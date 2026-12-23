@@ -1,136 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-22T19:04-04:00",
- "hoje": "2026-12-22",
+ "gerado_em": "2026-12-23T01:58-04:00",
+ "hoje": "2026-12-23",
  "dias": [
-  "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "eventos": [
-  {
-   "id": "1be7857a5118",
-   "data": "2026-12-22",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça Federal",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "jfmt"
-   ]
-  },
-  {
-   "id": "53d02a3b77ef",
-   "data": "2026-12-22",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Assembleia Legislativa",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "5fecfe4b3bc4",
-   "data": "2026-12-22",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Justiça Eleitoral",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "TRE-MT — Portarias 358/2026 e 511/2025",
-    "url": "https://www.tre-mt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "tre"
-   ]
-  },
-  {
-   "id": "709682869648",
-   "data": "2026-12-22",
-   "nivel": "ambar",
-   "titulo": "Recesso do TCE-MT",
-   "detalhe": "Recesso até 29/01 (fonte secundária)",
-   "fonte": {
-    "nome": "TCE-MT — recesso (fonte secundária)",
-    "url": "https://www.tce.mt.gov.br/legislacoes/portarias",
-    "oficial": false
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "93511e264d33",
-   "data": "2026-12-22",
-   "nivel": "ambar",
-   "titulo": "ALMT aprova Orçamento de 2027 de MT, de R$ 45,19 bilhões, e entra em recesso",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Página 1 MT",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE8wdkNBQzV1c2xQeUJwMFNkVm5PblNKMXlrMjdJTHE2eko4Q3pueHNTLXE3VjdJVkZPR0xJUEd4UDF1b0VWZTBuLUU5ekFvV0FUWHF6LUNBNVpUd3dqVmRkcm42NEU0dGkyQy1oam03UW1pMi16RjdiU205dm1CVU9oN2RkLUVlUzU2M0FQZjZ2S1FwWldaZ1JfaklnWDBLbmhZZm1abm1vRElx?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-22",
-   "pode_mudar": true,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "b6fa5c64270d",
-   "data": "2026-12-22",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça do Trabalho",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "trt"
-   ]
-  },
-  {
-   "id": "c73de0308409",
-   "data": "2026-12-22",
-   "nivel": "ambar",
-   "titulo": "Recesso forense — só plantão (padrão dos anos anteriores)",
-   "detalhe": "Datas de 2026/27 ainda não confirmadas",
-   "fonte": {
-    "nome": "TJMT — Portaria 1.254/2026",
-    "url": "https://www.tjmt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
   {
    "id": "523e514c94d7",
    "data": "2026-12-23",
