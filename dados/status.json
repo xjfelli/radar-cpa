@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-23T12:36-04:00",
+ "gerado_em": "2026-12-23T18:54-04:00",
  "hoje": "2026-12-23",
  "dias": [
   "2026-12-23",
@@ -42,6 +42,23 @@
    "pode_mudar": false,
    "orgaos": [
     "almt"
+   ]
+  },
+  {
+   "id": "988843ab3e9d",
+   "data": "2026-12-23",
+   "nivel": "ambar",
+   "titulo": "Detran-PR altera atendimento durante o recesso de Natal e Ano Novo",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Catve",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDlYZS0yOE84SjY0WlNtT3czUGNxV201SDkxbXB0MEh1bS1ZZDhaYWNEZDA0ZV9UTWtoWEd1Tl9iN0I3Y2pLVkkyTzVycUUzUE9JVjVwWmVxekVqYUtWS0tGT2Z4eExya0pxUFRuTVh2M3FaYzJQSmpsZWFYUzBia2ZUUGhmRjFRb3NmRGdwMUpkTnpuLU5TQklQRFJ2b0JPQlJv?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-23",
+   "pode_mudar": true,
+   "orgaos": [
+    "detran"
    ]
   },
   {
@@ -862,40 +879,6 @@
    ]
   },
   {
-   "id": "790bc3aa7f1a",
-   "data": "2026-12-31",
-   "nivel": "ambar",
-   "titulo": "Saiba como será o funcionamento dos órgãos públicos nos feriados",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/cidades/saiba-como-sera-o-funcionamento-dos-orgaos-publicos-nos-feriados/868861",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-23",
-   "pode_mudar": true,
-   "orgaos": [
-    "cridac"
-   ]
-  },
-  {
-   "id": "791df197a6c2",
-   "data": "2026-12-31",
-   "nivel": "ambar",
-   "titulo": "Saiba como será o funcionamento dos órgãos públicos nos feriados",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/cidades/saiba-como-sera-o-funcionamento-dos-orgaos-publicos-nos-feriados/868861",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-23",
-   "pode_mudar": true,
-   "orgaos": [
-    "lacen"
-   ]
-  },
-  {
    "id": "7a3ba96c0fd2",
    "data": "2026-12-31",
    "nivel": "vermelho",
@@ -927,60 +910,6 @@
    "pode_mudar": false,
    "orgaos": [
     "trt"
-   ]
-  },
-  {
-   "id": "ea2615fc95c7",
-   "data": "2026-12-31",
-   "nivel": "ambar",
-   "titulo": "Órgãos estaduais terão quatro dias sem expediente durante festas de fim de ano",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Só Notícias",
-    "url": "https://www.sonoticias.com.br/geral/orgaos-estaduais-terao-quatro-dias-sem-expediente-durante-festas-de-fim-de-ano/",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-23",
-   "pode_mudar": true,
-   "orgaos": [
-    "cridac",
-    "seciteci",
-    "lacen",
-    "saap",
-    "ses",
-    "sesp",
-    "iomat",
-    "seplag",
-    "setasc",
-    "detran",
-    "cge",
-    "jucemat",
-    "paiaguas",
-    "sema",
-    "secom",
-    "sinfra",
-    "seduc",
-    "intermat",
-    "sefaz",
-    "sedec",
-    "mtprev"
-   ]
-  },
-  {
-   "id": "ecc235215976",
-   "data": "2026-12-31",
-   "nivel": "ambar",
-   "titulo": "Saiba como será o funcionamento dos órgãos públicos nos feriados",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/cidades/saiba-como-sera-o-funcionamento-dos-orgaos-publicos-nos-feriados/868861",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-23",
-   "pode_mudar": true,
-   "orgaos": [
-    "ses"
    ]
   },
   {
