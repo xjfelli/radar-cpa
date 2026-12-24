@@ -1,136 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-23T18:54-04:00",
- "hoje": "2026-12-23",
+ "gerado_em": "2026-12-24T02:01-04:00",
+ "hoje": "2026-12-24",
  "dias": [
-  "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "eventos": [
-  {
-   "id": "523e514c94d7",
-   "data": "2026-12-23",
-   "nivel": "ambar",
-   "titulo": "Recesso do TCE-MT",
-   "detalhe": "Recesso até 29/01 (fonte secundária)",
-   "fonte": {
-    "nome": "TCE-MT — recesso (fonte secundária)",
-    "url": "https://www.tce.mt.gov.br/legislacoes/portarias",
-    "oficial": false
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "97c0703e69b8",
-   "data": "2026-12-23",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Assembleia Legislativa",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "988843ab3e9d",
-   "data": "2026-12-23",
-   "nivel": "ambar",
-   "titulo": "Detran-PR altera atendimento durante o recesso de Natal e Ano Novo",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Catve",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDlYZS0yOE84SjY0WlNtT3czUGNxV201SDkxbXB0MEh1bS1ZZDhaYWNEZDA0ZV9UTWtoWEd1Tl9iN0I3Y2pLVkkyTzVycUUzUE9JVjVwWmVxekVqYUtWS0tGT2Z4eExya0pxUFRuTVh2M3FaYzJQSmpsZWFYUzBia2ZUUGhmRjFRb3NmRGdwMUpkTnpuLU5TQklQRFJ2b0JPQlJv?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-23",
-   "pode_mudar": true,
-   "orgaos": [
-    "detran"
-   ]
-  },
-  {
-   "id": "beca59b041e1",
-   "data": "2026-12-23",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça Federal",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "jfmt"
-   ]
-  },
-  {
-   "id": "bf59c01f21ac",
-   "data": "2026-12-23",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Justiça Eleitoral",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "TRE-MT — Portarias 358/2026 e 511/2025",
-    "url": "https://www.tre-mt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "tre"
-   ]
-  },
-  {
-   "id": "c5a35f9e13ce",
-   "data": "2026-12-23",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça do Trabalho",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "trt"
-   ]
-  },
-  {
-   "id": "e1faa28fa7c6",
-   "data": "2026-12-23",
-   "nivel": "ambar",
-   "titulo": "Recesso forense — só plantão (padrão dos anos anteriores)",
-   "detalhe": "Datas de 2026/27 ainda não confirmadas",
-   "fonte": {
-    "nome": "TJMT — Portaria 1.254/2026",
-    "url": "https://www.tjmt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
   {
    "id": "02eafbe5462d",
    "data": "2026-12-24",
