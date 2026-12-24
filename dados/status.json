@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-24T02:01-04:00",
+ "gerado_em": "2026-12-24T12:29-04:00",
  "hoje": "2026-12-24",
  "dias": [
   "2026-12-24",
@@ -614,23 +614,6 @@
    "pode_mudar": true,
    "orgaos": [
     "tce"
-   ]
-  },
-  {
-   "id": "85bf242c9fe3",
-   "data": "2026-12-30",
-   "nivel": "verde",
-   "titulo": "Desenvolve MT prorroga mutirão de renegociação de dívidas até 30 de dezembro",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Página 1 MT",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHBkSjk1TG53TnVxcTVnTEpzdkphZzJ5cUE5b0k4eU53a2F4ZllOR1I2cjluQklPNGhMT0lQa0xHUmNpdFExSldXTWJvRjVXYU5FeFhSVFc4T1NrSzRINEdtQ1h1Vjc4aDNUOHFLUUlIS1AxdktNR1dUcUx3OE43YzViS2lFYzdKcFJCcnl4WXRXMC1LQWkxU2pYS2pjTlE0RFJrbHZkWWZWeEFmalF3QQ?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "sedec"
    ]
   },
   {
