@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-26T01:51-04:00",
+ "gerado_em": "2026-12-26T11:41-04:00",
  "hoje": "2026-12-26",
  "dias": [
   "2026-12-28",
@@ -722,23 +722,6 @@
    "pode_mudar": false,
    "orgaos": [
     "jfmt"
-   ]
-  },
-  {
-   "id": "3e96a91a4dce",
-   "data": "2027-01-06",
-   "nivel": "ambar",
-   "titulo": "ALMT entra em recesso e volta em 6 de janeiro para a posse de Pivetta",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Repórter MT",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFNCWVhJUmU0Q3pNNThjbU1RanFWWHU3NWU3OXBqbmhIU3NmaWJTQWY1MGxUNGhpN1VFV1NBWWxKZjlraHprTG1LeTdVU2dJR1ZsX0ItY1NmdGFUSXZ0MTI1U3huTUVac243WnFBTWV5TjVwcjFRNlBnTlhMMUlqeXRBN3RkRnBxSzc5R3JPdnQ0SW1FaEQ3WFMyT05zOFRuNGJvUDducFVIdlZmb21MeWxRYkQwaFk?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "almt"
    ]
   },
   {
