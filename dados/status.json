@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-28T02:27-04:00",
+ "gerado_em": "2026-12-28T15:59-04:00",
  "hoje": "2026-12-28",
  "dias": [
   "2026-12-28",
@@ -250,6 +250,23 @@
    "pode_mudar": false,
    "orgaos": [
     "jfmt"
+   ]
+  },
+  {
+   "id": "24ab082d4d03",
+   "data": "2026-12-30",
+   "nivel": "verde",
+   "titulo": "Desenvolve MT prorroga mutirão de renegociação até 30 de dezembro",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "A Bronca Popular",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa2ZJTGdKQk94OE9UQVpNN1hOUENROFM2NnFZeTRNNzByWERXWU9oUlB5UHR6cG1mQnpLYXFIREZJcmRXVG8wVFdZb1FfVWw1dTloTFRLV0lwWks0M3hCai1vdW9Ed2FFZmxyUnFqSUZoSUdKQ192aHhZSEo1Y1NKb2pGWkpEdGdfV0NZU2RKaktQNDhNMjRlU2VtaDgtR0Z6VW1TcDAxcW1IdHZNZ2dpaEw3dw?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "sedec"
    ]
   },
   {
