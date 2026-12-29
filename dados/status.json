@@ -1,119 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-28T23:41-04:00",
- "hoje": "2026-12-28",
+ "gerado_em": "2026-12-29T13:14-04:00",
+ "hoje": "2026-12-29",
  "dias": [
-  "2026-12-28",
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-04"
  ],
  "eventos": [
-  {
-   "id": "0088f23a8c6a",
-   "data": "2026-12-28",
-   "nivel": "ambar",
-   "titulo": "Recesso forense — só plantão (padrão dos anos anteriores)",
-   "detalhe": "Datas de 2026/27 ainda não confirmadas",
-   "fonte": {
-    "nome": "TJMT — Portaria 1.254/2026",
-    "url": "https://www.tjmt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
-  {
-   "id": "1257410cbe02",
-   "data": "2026-12-28",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Assembleia Legislativa",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "7a2b7e92ec76",
-   "data": "2026-12-28",
-   "nivel": "ambar",
-   "titulo": "Recesso do TCE-MT",
-   "detalhe": "Recesso até 29/01 (fonte secundária)",
-   "fonte": {
-    "nome": "TCE-MT — recesso (fonte secundária)",
-    "url": "https://www.tce.mt.gov.br/legislacoes/portarias",
-    "oficial": false
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "8aba11feb71c",
-   "data": "2026-12-28",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça do Trabalho",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "trt"
-   ]
-  },
-  {
-   "id": "8d78170ce32f",
-   "data": "2026-12-28",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça Federal",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "jfmt"
-   ]
-  },
-  {
-   "id": "df4aedc21845",
-   "data": "2026-12-28",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Justiça Eleitoral",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "TRE-MT — Portarias 358/2026 e 511/2025",
-    "url": "https://www.tre-mt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "tre"
-   ]
-  },
   {
    "id": "17b4a623e4ca",
    "data": "2026-12-29",
@@ -216,6 +112,25 @@
    "pode_mudar": false,
    "orgaos": [
     "almt"
+   ]
+  },
+  {
+   "id": "d1b08f13b7f0",
+   "data": "2026-12-29",
+   "nivel": "ambar",
+   "titulo": "Recesso forense: TJMT mantém sistemas essenciais em funcionamento e orienta usuários sobre acesso durante o período em Mato Grosso",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Cliquef5",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYWVselVLTlI0ZG9GaHgzR242Z2huZXJ3VnFhNkY1d0xhMlc1bElUQTROZ2dZd0lzNzFMYklzYWgwUUhSem8weGhvbUV1eUdBSi1ZYlU3M1dRVmg0M3l1SDlqcGpJYWJlSHB5MzZ5ai1pVjg0MFF6THM5ZEJkZGlidlBwQk9URmN6UGRlUFBaNTlYTkJ1VmJMMnpobERpZk4xdlFFQUZTYW9WbS1XOHNTcUNVZlRncmlzVDhMblZ1WldqZnFxZ0prV01OdGhNTUFzV05YZFBOdkZJTnRCU3pDWVhQX1FJWnd1Y1VvUlRIZ1Jwclc1NEdqOExJUEdyWW82QVE?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-29",
+   "pode_mudar": true,
+   "orgaos": [
+    "tjmt",
+    "forum",
+    "juizados"
    ]
   },
   {
