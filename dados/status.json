@@ -1,138 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-29T19:36-04:00",
- "hoje": "2026-12-29",
+ "gerado_em": "2026-12-30T02:21-04:00",
+ "hoje": "2026-12-30",
  "dias": [
-  "2026-12-29",
   "2026-12-30",
   "2026-12-31",
   "2027-01-01",
-  "2027-01-04"
+  "2027-01-04",
+  "2027-01-05"
  ],
  "eventos": [
-  {
-   "id": "17b4a623e4ca",
-   "data": "2026-12-29",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça do Trabalho",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "trt"
-   ]
-  },
-  {
-   "id": "34b4a30bb3a0",
-   "data": "2026-12-29",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça Federal",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "jfmt"
-   ]
-  },
-  {
-   "id": "771c8bdb74e7",
-   "data": "2026-12-29",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Justiça Eleitoral",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "TRE-MT — Portarias 358/2026 e 511/2025",
-    "url": "https://www.tre-mt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "tre"
-   ]
-  },
-  {
-   "id": "815ecaf4091c",
-   "data": "2026-12-29",
-   "nivel": "ambar",
-   "titulo": "Recesso forense — só plantão (padrão dos anos anteriores)",
-   "detalhe": "Datas de 2026/27 ainda não confirmadas",
-   "fonte": {
-    "nome": "TJMT — Portaria 1.254/2026",
-    "url": "https://www.tjmt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
-  {
-   "id": "8db62d400a30",
-   "data": "2026-12-29",
-   "nivel": "ambar",
-   "titulo": "Recesso do TCE-MT",
-   "detalhe": "Recesso até 29/01 (fonte secundária)",
-   "fonte": {
-    "nome": "TCE-MT — recesso (fonte secundária)",
-    "url": "https://www.tce.mt.gov.br/legislacoes/portarias",
-    "oficial": false
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "ba22260a95b3",
-   "data": "2026-12-29",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Assembleia Legislativa",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "df4bf9c8ffb9",
-   "data": "2026-12-29",
-   "nivel": "ambar",
-   "titulo": "Justiça determina retorno de quatro diretores aos cargos na AMM",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Gazeta Digital",
-    "url": "https://www.gazetadigital.com.br/editorias/judiciario/justica-determina-retorno-de-quatro-diretores-aos-cargos-na-amm/869400",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-29",
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
   {
    "id": "0c3bddde4cdb",
    "data": "2026-12-30",
