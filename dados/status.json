@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-30T12:59-04:00",
+ "gerado_em": "2026-12-30T19:37-04:00",
  "hoje": "2026-12-30",
  "dias": [
   "2026-12-30",
@@ -42,23 +42,6 @@
    "pode_mudar": false,
    "orgaos": [
     "jfmt"
-   ]
-  },
-  {
-   "id": "24ab082d4d03",
-   "data": "2026-12-30",
-   "nivel": "verde",
-   "titulo": "Desenvolve MT prorroga mutirão de renegociação até 30 de dezembro",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "A Bronca Popular",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa2ZJTGdKQk94OE9UQVpNN1hOUENROFM2NnFZeTRNNzByWERXWU9oUlB5UHR6cG1mQnpLYXFIREZJcmRXVG8wVFdZb1FfVWw1dTloTFRLV0lwWks0M3hCai1vdW9Ed2FFZmxyUnFqSUZoSUdKQ192aHhZSEo1Y1NKb2pGWkpEdGdfV0NZU2RKaktQNDhNMjRlU2VtaDgtR0Z6VW1TcDAxcW1IdHZNZ2dpaEw3dw?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "sedec"
    ]
   },
   {
@@ -129,6 +112,23 @@
    "pode_mudar": false,
    "orgaos": [
     "almt"
+   ]
+  },
+  {
+   "id": "bd7689d92151",
+   "data": "2026-12-30",
+   "nivel": "verde",
+   "titulo": "Desenvolve MT prorroga mutirão de renegociação de dívidas até 30 de dezembro",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Fatos de Mato Grosso",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDQzQU9BRFVrczBBZDJvTV9PaVlCZkJCbldfS2ZnTGYwX18wRVNrbzhrcmoxQ1BlX3F3ZG5GVHljM0hXR0dQWVJqdXJQWWJDdXUxOF8wWVdEZnp0THlfZ0dYc3pBbkM5N2hLX01Ic2dpVm92U2I1eC13MGxWRkFxZFFpRE8tY0w1R2JFbkhyUWJCWFd3WHpvYUVfS2NKVS02VXBjTTQ1bkdhM244X2pNcmE5ZVVOUkNUY2I5V0RHcnMwSTA?oc=5",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-21",
+   "pode_mudar": true,
+   "orgaos": [
+    "sedec"
    ]
   },
   {
