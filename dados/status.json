@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-31T02:17-04:00",
+ "gerado_em": "2026-12-31T13:10-04:00",
  "hoje": "2026-12-31",
  "dias": [
   "2026-12-31",
@@ -132,6 +132,23 @@
    "pode_mudar": false,
    "orgaos": [
     "almt"
+   ]
+  },
+  {
+   "id": "b31c335c33a1",
+   "data": "2026-12-31",
+   "nivel": "ambar",
+   "titulo": "Baixinha aciona a Justiça para cancelar sessão desta quinta",
+   "detalhe": "Notícia na imprensa — confira a fonte",
+   "fonte": {
+    "nome": "Gazeta Digital",
+    "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/baixinha-aciona-a-justica-para-cancelar-sessao-desta-quinta/869562",
+    "oficial": false
+   },
+   "publicado_em": "2026-12-31",
+   "pode_mudar": true,
+   "orgaos": [
+    "sema"
    ]
   },
   {
