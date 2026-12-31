@@ -1,136 +1,15 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-30T19:37-04:00",
- "hoje": "2026-12-30",
+ "gerado_em": "2026-12-31T02:17-04:00",
+ "hoje": "2026-12-31",
  "dias": [
-  "2026-12-30",
   "2026-12-31",
   "2027-01-01",
   "2027-01-04",
-  "2027-01-05"
+  "2027-01-05",
+  "2027-01-06"
  ],
  "eventos": [
-  {
-   "id": "0c3bddde4cdb",
-   "data": "2026-12-30",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça do Trabalho",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "trt"
-   ]
-  },
-  {
-   "id": "22781212f6e8",
-   "data": "2026-12-30",
-   "nivel": "vermelho",
-   "titulo": "Recesso forense da Justiça Federal",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "Lei 5.010/1966, art. 62 (recesso forense federal)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "jfmt"
-   ]
-  },
-  {
-   "id": "3930efa0080c",
-   "data": "2026-12-30",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Justiça Eleitoral",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "TRE-MT — Portarias 358/2026 e 511/2025",
-    "url": "https://www.tre-mt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "tre"
-   ]
-  },
-  {
-   "id": "67ef5f3ad73e",
-   "data": "2026-12-30",
-   "nivel": "ambar",
-   "titulo": "Recesso forense — só plantão (padrão dos anos anteriores)",
-   "detalhe": "Datas de 2026/27 ainda não confirmadas",
-   "fonte": {
-    "nome": "TJMT — Portaria 1.254/2026",
-    "url": "https://www.tjmt.jus.br/",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tjmt",
-    "forum",
-    "juizados"
-   ]
-  },
-  {
-   "id": "6ffc30a1f0b0",
-   "data": "2026-12-30",
-   "nivel": "ambar",
-   "titulo": "Recesso do TCE-MT",
-   "detalhe": "Recesso até 29/01 (fonte secundária)",
-   "fonte": {
-    "nome": "TCE-MT — recesso (fonte secundária)",
-    "url": "https://www.tce.mt.gov.br/legislacoes/portarias",
-    "oficial": false
-   },
-   "publicado_em": null,
-   "pode_mudar": true,
-   "orgaos": [
-    "tce"
-   ]
-  },
-  {
-   "id": "aff5a084a560",
-   "data": "2026-12-30",
-   "nivel": "vermelho",
-   "titulo": "Recesso da Assembleia Legislativa",
-   "detalhe": "Dia todo",
-   "fonte": {
-    "nome": "ALMT — Portaria MD 67/2025",
-    "url": "https://diariooficial.al.mt.gov.br/publicacoes/?q=ponto+facultativo",
-    "oficial": true
-   },
-   "publicado_em": null,
-   "pode_mudar": false,
-   "orgaos": [
-    "almt"
-   ]
-  },
-  {
-   "id": "bd7689d92151",
-   "data": "2026-12-30",
-   "nivel": "verde",
-   "titulo": "Desenvolve MT prorroga mutirão de renegociação de dívidas até 30 de dezembro",
-   "detalhe": "Notícia na imprensa — confira a fonte",
-   "fonte": {
-    "nome": "Fatos de Mato Grosso",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDQzQU9BRFVrczBBZDJvTV9PaVlCZkJCbldfS2ZnTGYwX18wRVNrbzhrcmoxQ1BlX3F3ZG5GVHljM0hXR0dQWVJqdXJQWWJDdXUxOF8wWVdEZnp0THlfZ0dYc3pBbkM5N2hLX01Ic2dpVm92U2I1eC13MGxWRkFxZFFpRE8tY0w1R2JFbkhyUWJCWFd3WHpvYUVfS2NKVS02VXBjTTQ1bkdhM244X2pNcmE5ZVVOUkNUY2I5V0RHcnMwSTA?oc=5",
-    "oficial": false
-   },
-   "publicado_em": "2026-12-21",
-   "pode_mudar": true,
-   "orgaos": [
-    "sedec"
-   ]
-  },
   {
    "id": "07e9da641860",
    "data": "2026-12-31",
